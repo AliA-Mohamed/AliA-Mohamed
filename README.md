@@ -16,7 +16,7 @@ My background combines **wet-lab experience** (cell culture, imaging, molecular 
 
 ## Skills  
 - **Programming & Data Analysis**: R, Python, Bash  
-- **Pipelines & Reproducibility**: Snakemake, Nextflow, Conda, Docker  
+- **Pipelines & Reproducibility**: Snakemake, Nextflow, Conda  
 - **Omics**: RNA-seq, scRNA-seq, proteomics, transcriptomics  
 - **Experimental**: Stem cell culture, mitochondrial function assays, imaging  
 
